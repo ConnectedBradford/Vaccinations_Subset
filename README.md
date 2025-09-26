@@ -2,10 +2,10 @@
   <img align="left" alt="ConnectedBradford" width="55px" src="https://github.com/ShoreRob1/Images/blob/main/CB%20logo%201.png?raw=true" />
 </a>
 
-This is the Connected Bradford Vaccinations Subset. GitHub page where you can find a summary of the dataset(s), data dictionaries and helpful code.
+This is the Connected Bradford Vaccinations Subset GitHub page where you can find a summary of the dataset(s), data dictionaries and helpful code.
 Repository last updated 02/08/2025
 
-Teh Subset is based on Vaccinations data from the Primary Care database, so as such is contained within the Primary Care FDM also.
+The Subset is based on Vaccinations data from the Connected Bradford Primary Care database, so as such is contained within the Primary Care FDM also. It has been extracted as a subset to enable researchers to understand what it contains and its limitations.
 
 # CB_FDM_Vaccinations Data 
 
